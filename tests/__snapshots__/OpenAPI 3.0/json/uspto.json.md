@@ -32,7 +32,7 @@ GET /
 | apis | object[] | No | - |
 
 
-**apis 数组项结构:**
+**apis Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

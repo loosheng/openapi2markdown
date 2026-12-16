@@ -125,7 +125,7 @@ function isOpenAPIV3(
   return Reflect.has(openapiJSON, 'components')
 }
 
-// 预处理 OpenAPI JSON，将 components.schemas 中key 包含 / 的转换为 _
+// Preprocess OpenAPI JSON, replace / in components.schemas keys with _
 function preprocessOpenAPIJSON(
   openapiString: string,
   tolerant = false,
@@ -175,7 +175,7 @@ function preprocessOpenAPIJSON(
 
 // Helper function: Get friendly name for parameter type
 function getParameterTypeName(parameter: any, texts: any): string {
-  // OpenAPI 3.x: 使用 parameter.schema
+  // OpenAPI 3.x: use parameter.schema
   if (parameter.schema) {
     const schema = parameter.schema
     if (schema.type === 'array') {
@@ -195,7 +195,7 @@ function getParameterTypeName(parameter: any, texts: any): string {
     return schema.type || texts.unknown || 'unknown'
   }
 
-  // Swagger 2.0: 直接使用 parameter.type
+  // Swagger 2.0: use parameter.type directly
   if (parameter.type) {
     if (parameter.type === 'array') {
       const itemType = parameter.items?.type || texts.unknown || 'unknown'
@@ -341,7 +341,7 @@ function formatSchemaProperties(
           Object.keys(resolvedItems.properties).length > 0
         ) {
           addNestedSection(
-            `\n**${name} 数组项结构:**`,
+            `\n**${name} ${texts.arrayItemStructure}:**`,
             resolvedItems.properties || {},
             resolvedItems.required || [],
             visitKey,
@@ -356,7 +356,7 @@ function formatSchemaProperties(
       const objectProperties = effectiveProp.properties || prop.properties
       if (objectProperties && Object.keys(objectProperties).length > 0) {
         addNestedSection(
-          `\n**${name} 对象结构:**`,
+          `\n**${name} ${texts.objectStructure}:**`,
           objectProperties,
           effectiveProp.required || prop.required || [],
           visitKeyBase,
@@ -433,10 +433,10 @@ function formatSchema(
 
 // Check if response has schema
 function hasResponseSchema(response: any): boolean {
-  // Swagger 2.0: 检查 response.schema
+  // Swagger 2.0: check response.schema
   if (response.schema) return true
 
-  // OpenAPI 3.x: 检查 response.content 中是否有 schema
+  // OpenAPI 3.x: check response.content for schema
   if (response.content) {
     for (const contentType of Object.keys(response.content)) {
       if (response.content[contentType].schema) return true
@@ -731,7 +731,7 @@ export async function openapi2markdown(
                   md.paragraph(`**${statusCode}**`)
                 }
 
-                // OpenAPI 3.x: 使用 response.content
+                // OpenAPI 3.x: use response.content
                 if (response.content) {
                   const contentTypes = Object.keys(response.content)
 
@@ -750,7 +750,7 @@ export async function openapi2markdown(
                     }
                   }
                 }
-                // Swagger 2.0: 直接使用 response.schema
+                // Swagger 2.0: use response.schema directly
                 else if (response.schema) {
                   if (response.schema.title) {
                     md.paragraph(
@@ -883,7 +883,7 @@ export async function openapi2markdown(
                   md.paragraph(`**${statusCode}**`)
                 }
 
-                // OpenAPI 3.x: 使用 response.content
+                // OpenAPI 3.x: use response.content
                 if (response.content) {
                   const contentTypes = Object.keys(response.content)
 
@@ -902,7 +902,7 @@ export async function openapi2markdown(
                     }
                   }
                 }
-                // Swagger 2.0: 直接使用 response.schema
+                // Swagger 2.0: use response.schema directly
                 else if (response.schema) {
                   if (response.schema.title) {
                     md.paragraph(

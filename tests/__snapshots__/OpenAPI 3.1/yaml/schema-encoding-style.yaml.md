@@ -29,7 +29,7 @@ PUT /form/primitive
 | object | object | No | - |
 
 
-**object 对象结构:**
+**object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

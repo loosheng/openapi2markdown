@@ -789,7 +789,7 @@ GET /docs/{slug}
 | error | object | No | - |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -851,7 +851,7 @@ PUT /docs/{slug}
 | parentDocSlug | string | No | If this page is a subpage, this field will be the slug of the parent document. You can get this through https://docs.readme.com/main/reference/docs#getdoc. This field is an alternative to the `parentDoc` field. |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -878,7 +878,7 @@ PUT /docs/{slug}
 | error | object | No | - |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -979,7 +979,7 @@ GET /docs/{slug}/production
 | error | object | No | - |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1040,7 +1040,7 @@ POST /docs
 | parentDocSlug | string | No | If this page is a subpage, this field will be the slug of the parent document. You can get this through https://docs.readme.com/main/reference/docs#getdoc. This field is an alternative to the `parentDoc` field. |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1067,7 +1067,7 @@ POST /docs
 | error | object | No | - |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

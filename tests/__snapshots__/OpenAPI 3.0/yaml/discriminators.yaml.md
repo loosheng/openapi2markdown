@@ -50,7 +50,7 @@ PATCH /redocly-flavored-discriminator
 | some_other_property | string | No | Some other property that should render alongside the discriminated property |
 
 
-**vehicle 对象结构:**
+**vehicle Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

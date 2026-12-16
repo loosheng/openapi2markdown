@@ -46,21 +46,21 @@ GET /anything/object
 | pets | object[] | No | - |
 
 
-**object 对象结构:**
+**object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | primitive | boolean | No | - |
 
 
-**array 数组项结构:**
+**array Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | primitive | boolean | No | - |
 
 
-**pets 数组项结构:**
+**pets Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -106,21 +106,21 @@ GET /anything/object
 | pets | object[] | No | - |
 
 
-**object 对象结构:**
+**object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | primitive | boolean | No | - |
 
 
-**array 数组项结构:**
+**array Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | primitive | boolean | No | - |
 
 
-**pets 数组项结构:**
+**pets Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -175,21 +175,21 @@ GET /anything/markdown
 | pets | object[] | No | - |
 
 
-**object 对象结构:**
+**object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | primitive | boolean | No | - |
 
 
-**array 数组项结构:**
+**array Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | primitive | boolean | No | - |
 
 
-**pets 数组项结构:**
+**pets Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -233,21 +233,21 @@ GET /anything/markdown
 | pets | object[] | No | - |
 
 
-**object 对象结构:**
+**object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | primitive | boolean | No | - |
 
 
-**array 数组项结构:**
+**array Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | primitive | boolean | No | - |
 
 
-**pets 数组项结构:**
+**pets Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

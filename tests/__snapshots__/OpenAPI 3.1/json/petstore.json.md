@@ -38,7 +38,7 @@ POST /pet
 | status | string | No | pet status in the store |
 
 
-**category 对象结构:**
+**category Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -46,7 +46,7 @@ POST /pet
 | name | string | No | - |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -72,7 +72,7 @@ POST /pet
 | status | string | No | pet status in the store |
 
 
-**category 对象结构:**
+**category Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -80,7 +80,7 @@ POST /pet
 | name | string | No | - |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -114,7 +114,7 @@ PUT /pet
 | status | string | No | pet status in the store |
 
 
-**category 对象结构:**
+**category Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -122,7 +122,7 @@ PUT /pet
 | name | string | No | - |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -148,7 +148,7 @@ PUT /pet
 | status | string | No | pet status in the store |
 
 
-**category 对象结构:**
+**category Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -156,7 +156,7 @@ PUT /pet
 | name | string | No | - |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -248,7 +248,7 @@ GET /pet/{petId}
 | status | string | No | pet status in the store |
 
 
-**category 对象结构:**
+**category Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -256,7 +256,7 @@ GET /pet/{petId}
 | name | string | No | - |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -278,7 +278,7 @@ GET /pet/{petId}
 | status | string | No | pet status in the store |
 
 
-**category 对象结构:**
+**category Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -286,7 +286,7 @@ GET /pet/{petId}
 | name | string | No | - |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

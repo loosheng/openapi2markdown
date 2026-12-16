@@ -260,7 +260,7 @@ object
 | partSchema | object | No | Part信息 |
 
 
-**partSchema 对象结构:**
+**partSchema Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -295,7 +295,7 @@ POST /user/{deviceId}/body1
 | partSchema | object | No | Part信息 |
 
 
-**partSchema 对象结构:**
+**partSchema Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -318,7 +318,7 @@ POST /user/{deviceId}/body1
 | partSchema | object | No | Part信息 |
 
 
-**partSchema 对象结构:**
+**partSchema Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -353,7 +353,7 @@ POST /user/getRequest1
 | partSchema | object | No | Part信息 |
 
 
-**partSchema 对象结构:**
+**partSchema Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -376,7 +376,7 @@ POST /user/getRequest1
 | partSchema | object | No | Part信息 |
 
 
-**partSchema 对象结构:**
+**partSchema Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -443,7 +443,7 @@ POST /user/createOneSchema
 | partSchema | object | No | Part信息 |
 
 
-**partSchema 对象结构:**
+**partSchema Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -466,7 +466,7 @@ POST /user/createOneSchema
 | partSchema | object | No | Part信息 |
 
 
-**partSchema 对象结构:**
+**partSchema Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -531,7 +531,7 @@ GET /user/getRequest
 | partSchema | object | No | Part信息 |
 
 
-**partSchema 对象结构:**
+**partSchema Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

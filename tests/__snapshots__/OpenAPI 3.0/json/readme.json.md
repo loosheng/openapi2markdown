@@ -829,7 +829,7 @@ POST /docs
 | parentDocSlug | string | No | If this page is a subpage, this field will be the slug of the parent document. You can get this through https://docs.readme.com/main/reference/docs#getdoc. This field is an alternative to the `parentDoc` field. |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -859,7 +859,7 @@ POST /docs
 | error | object | No | This is used for docs with the `type` set to `error`. The `error` page type and this `error` object have been deprecated. |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -951,7 +951,7 @@ GET /docs/{slug}
 | error | object | No | This is used for docs with the `type` set to `error`. The `error` page type and this `error` object have been deprecated. |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1016,7 +1016,7 @@ PUT /docs/{slug}
 | parentDocSlug | string | No | If this page is a subpage, this field will be the slug of the parent document. You can get this through https://docs.readme.com/main/reference/docs#getdoc. This field is an alternative to the `parentDoc` field. |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1046,7 +1046,7 @@ PUT /docs/{slug}
 | error | object | No | This is used for docs with the `type` set to `error`. The `error` page type and this `error` object have been deprecated. |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1150,7 +1150,7 @@ GET /docs/{slug}/production
 | error | object | No | This is used for docs with the `type` set to `error`. The `error` page type and this `error` object have been deprecated. |
 
 
-**error 对象结构:**
+**error Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1489,7 +1489,7 @@ POST /owlbot/ask
 | sources | object[] | No | - |
 
 
-**sources 数组项结构:**
+**sources Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

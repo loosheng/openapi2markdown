@@ -31,7 +31,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -42,7 +42,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -53,7 +53,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -64,7 +64,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -75,7 +75,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -86,7 +86,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -97,7 +97,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -108,7 +108,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -119,7 +119,7 @@ GET /anything
 | detailedErrorCode | integer | No | - |
 
 
-**inner 对象结构:**
+**inner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

@@ -327,7 +327,7 @@ Though its supported, not all OpenAPI validators allow it though so our support 
 | array<array<object>> | array[] | No | - |
 
 
-**array<object> 数组项结构:**
+**array<object> Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -410,7 +410,7 @@ POST /anything/objects
 | object (without `properties`) | object | No | Because this object is missing a `properties` declaration we should treat it as if `additionalProperties: true` were present on it so the enduser can still use it with the form. |
 
 
-**object 对象结构:**
+**object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -421,14 +421,14 @@ POST /anything/objects
 | array | string[] | No | - |
 
 
-**object 对象结构:**
+**object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | string | string | No | - |
 
 
-**object (with `title`) 对象结构:**
+**object (with `title`) Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -439,14 +439,14 @@ POST /anything/objects
 | array | string[] | No | - |
 
 
-**object 对象结构:**
+**object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | string | string | No | - |
 
 
-**object (without an explicit `type`) 对象结构:**
+**object (without an explicit `type`) Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -544,7 +544,7 @@ POST /anything/circular
 | circular | object | No | - |
 
 
-**circular 对象结构:**
+**circular Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -552,7 +552,7 @@ POST /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -560,7 +560,7 @@ POST /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -568,7 +568,7 @@ POST /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -576,7 +576,7 @@ POST /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -584,7 +584,7 @@ POST /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -592,7 +592,7 @@ POST /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -600,7 +600,7 @@ POST /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -608,7 +608,7 @@ POST /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -642,7 +642,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -650,7 +650,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -658,7 +658,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -666,7 +666,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -674,7 +674,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -682,7 +682,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -690,7 +690,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -698,7 +698,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -706,7 +706,7 @@ PATCH /anything/circular
 | children | object[] | No | - |
 
 
-**children 数组项结构:**
+**children Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -792,7 +792,7 @@ POST /anything/quirks
 | implicit object | unknown | No | This object property is missing an explicit `type: object` but since it has an `properties` declaration we're implicitly treating it as an object. |
 
 
-**implicit object 对象结构:**
+**implicit object Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

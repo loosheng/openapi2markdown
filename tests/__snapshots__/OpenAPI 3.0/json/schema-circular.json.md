@@ -27,28 +27,28 @@ PUT /nestedTest
 | obj | object | No | - |
 
 
-**obj 对象结构:**
+**obj Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff | object | No | - |
 
 
-**ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff 对象结构:**
+**ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | fooa | object | No | - |
 
 
-**fooa 对象结构:**
+**fooa Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | foob: | object | No | - |
 
 
-**foob: 对象结构:**
+**foob: Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -79,7 +79,7 @@ PUT /circular
 | typename | string | No | - |
 
 
-**file 对象结构:**
+**file Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -97,7 +97,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -110,14 +110,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -128,7 +128,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -143,7 +143,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -156,14 +156,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -174,7 +174,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -189,7 +189,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -202,14 +202,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -220,7 +220,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -235,7 +235,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -248,14 +248,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -266,7 +266,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -281,7 +281,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -294,14 +294,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -312,7 +312,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -327,7 +327,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -340,14 +340,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -358,7 +358,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -373,7 +373,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -386,14 +386,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -404,7 +404,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -419,7 +419,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -432,14 +432,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -450,7 +450,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -465,7 +465,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -479,14 +479,14 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -500,7 +500,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -513,14 +513,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -531,7 +531,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -546,21 +546,21 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -574,7 +574,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -587,14 +587,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -605,7 +605,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -620,7 +620,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -633,14 +633,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -651,7 +651,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -666,7 +666,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -680,28 +680,28 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -715,7 +715,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -728,14 +728,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -746,7 +746,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -761,7 +761,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -774,14 +774,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -792,7 +792,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -807,7 +807,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -820,14 +820,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -838,7 +838,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -853,7 +853,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -867,14 +867,14 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -888,7 +888,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -901,14 +901,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -919,7 +919,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -934,35 +934,35 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -976,7 +976,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -989,14 +989,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1007,7 +1007,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1022,7 +1022,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1035,14 +1035,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1053,7 +1053,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1068,7 +1068,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1081,14 +1081,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1099,7 +1099,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1114,7 +1114,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1127,14 +1127,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1145,7 +1145,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1160,7 +1160,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1174,14 +1174,14 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1195,7 +1195,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1208,14 +1208,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1226,7 +1226,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1241,21 +1241,21 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1269,7 +1269,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1282,14 +1282,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1300,7 +1300,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1315,7 +1315,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1328,14 +1328,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1346,7 +1346,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1361,7 +1361,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1375,42 +1375,42 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1424,7 +1424,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1437,14 +1437,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1455,7 +1455,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1470,7 +1470,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1483,14 +1483,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1501,7 +1501,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1516,7 +1516,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1529,14 +1529,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1547,7 +1547,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1562,7 +1562,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1575,14 +1575,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1593,7 +1593,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1608,7 +1608,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1621,14 +1621,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1639,7 +1639,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1654,7 +1654,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1668,14 +1668,14 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1689,7 +1689,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1702,14 +1702,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1720,7 +1720,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1735,21 +1735,21 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1763,7 +1763,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1776,14 +1776,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1794,7 +1794,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1809,7 +1809,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1822,14 +1822,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1840,7 +1840,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1855,7 +1855,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1869,28 +1869,28 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1904,7 +1904,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1917,14 +1917,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1935,7 +1935,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1950,7 +1950,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1963,14 +1963,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1981,7 +1981,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1996,7 +1996,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2009,14 +2009,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2027,7 +2027,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2042,7 +2042,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2056,14 +2056,14 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2077,7 +2077,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2090,14 +2090,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2108,7 +2108,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2123,49 +2123,49 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2179,7 +2179,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2192,14 +2192,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2210,7 +2210,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2225,7 +2225,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2238,14 +2238,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2256,7 +2256,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2271,7 +2271,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2284,14 +2284,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2302,7 +2302,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2317,7 +2317,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2330,14 +2330,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2348,7 +2348,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2363,7 +2363,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2376,14 +2376,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2394,7 +2394,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2409,7 +2409,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2422,14 +2422,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2440,7 +2440,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2455,7 +2455,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2469,14 +2469,14 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2490,7 +2490,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2503,14 +2503,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2521,7 +2521,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2536,21 +2536,21 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2564,7 +2564,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2577,14 +2577,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2595,7 +2595,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2610,7 +2610,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2623,14 +2623,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2641,7 +2641,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2656,7 +2656,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2670,28 +2670,28 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2705,7 +2705,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2718,14 +2718,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2736,7 +2736,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2751,7 +2751,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2764,14 +2764,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2782,7 +2782,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2797,7 +2797,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2810,14 +2810,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2828,7 +2828,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2843,7 +2843,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2857,14 +2857,14 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2878,7 +2878,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2891,14 +2891,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2909,7 +2909,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2924,35 +2924,35 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2966,7 +2966,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2979,14 +2979,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2997,7 +2997,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3012,7 +3012,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3025,14 +3025,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3043,7 +3043,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3058,7 +3058,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3071,14 +3071,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3089,7 +3089,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3104,7 +3104,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3117,14 +3117,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3135,7 +3135,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3150,7 +3150,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3164,14 +3164,14 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3185,7 +3185,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3198,14 +3198,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3216,7 +3216,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3231,21 +3231,21 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3259,7 +3259,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3272,14 +3272,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3290,7 +3290,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3305,7 +3305,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**contentDisposition 对象结构:**
+**contentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3318,14 +3318,14 @@ PUT /circular
 | size | integer | No | - |
 
 
-**headers 对象结构:**
+**headers Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**mediaType 对象结构:**
+**mediaType Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3336,7 +3336,7 @@ PUT /circular
 | wildcardSubtype | boolean | No | - |
 
 
-**parent 对象结构:**
+**parent Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3351,7 +3351,7 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**bodyParts 数组项结构:**
+**bodyParts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3365,56 +3365,56 @@ PUT /circular
 | parameterizedHeaders | object | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | empty | boolean | No | - |
 
 
-**formDataContentDisposition 对象结构:**
+**formDataContentDisposition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3428,7 +3428,7 @@ PUT /circular
 | name | string | No | - |
 
 
-**parameterizedHeaders 对象结构:**
+**parameterizedHeaders Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3454,14 +3454,14 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3471,7 +3471,7 @@ POST /not-quite-circular
 | dateTimeBefore | string | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3479,14 +3479,14 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3496,7 +3496,7 @@ POST /not-quite-circular
 | dateTimeBefore | string | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3504,14 +3504,14 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3521,7 +3521,7 @@ POST /not-quite-circular
 | dateTimeBefore | string | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3529,7 +3529,7 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3537,7 +3537,7 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3545,14 +3545,14 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3562,7 +3562,7 @@ POST /not-quite-circular
 | dateTimeBefore | string | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3570,7 +3570,7 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3578,7 +3578,7 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3586,14 +3586,14 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3603,7 +3603,7 @@ POST /not-quite-circular
 | dateTimeBefore | string | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3611,14 +3611,14 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3628,7 +3628,7 @@ POST /not-quite-circular
 | dateTimeBefore | string | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3636,7 +3636,7 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3644,7 +3644,7 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3652,14 +3652,14 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3669,7 +3669,7 @@ POST /not-quite-circular
 | dateTimeBefore | string | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3677,7 +3677,7 @@ POST /not-quite-circular
 | rules | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

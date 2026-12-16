@@ -29,7 +29,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -37,14 +37,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -53,7 +53,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -61,14 +61,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -77,7 +77,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -85,14 +85,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -101,7 +101,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -109,14 +109,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -125,7 +125,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -133,14 +133,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -149,7 +149,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -157,14 +157,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -173,7 +173,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -181,14 +181,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -197,7 +197,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -205,14 +205,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -221,7 +221,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -229,14 +229,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -245,7 +245,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -253,14 +253,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -269,7 +269,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -277,14 +277,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -293,7 +293,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -301,14 +301,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -317,7 +317,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -325,14 +325,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -341,7 +341,7 @@ GET /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -349,14 +349,14 @@ GET /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -382,7 +382,7 @@ POST /anything
 | circular | object | No | - |
 
 
-**circular 对象结构:**
+**circular Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -390,14 +390,14 @@ POST /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -406,7 +406,7 @@ POST /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -414,14 +414,14 @@ POST /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -430,7 +430,7 @@ POST /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -438,14 +438,14 @@ POST /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -454,7 +454,7 @@ POST /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -462,14 +462,14 @@ POST /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -478,7 +478,7 @@ POST /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -486,14 +486,14 @@ POST /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -502,7 +502,7 @@ POST /anything
 | offsetBefore | object | No | - |
 
 
-**offsetAfter 对象结构:**
+**offsetAfter Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -510,14 +510,14 @@ POST /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -526,7 +526,7 @@ POST /anything
 | offsetBefore | object | No | - |
 
 
-**offsetBefore 对象结构:**
+**offsetBefore Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -534,14 +534,14 @@ POST /anything
 | rules | object | No | - |
 
 
-**rules 对象结构:**
+**rules Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | transitions | object[] | No | - |
 
 
-**transitions 数组项结构:**
+**transitions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -581,63 +581,63 @@ Array, item type: object
 | stock | unknown | No | - |
 
 
-**stock 对象结构:**
+**stock Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | test_param | object[] | No | - |
 
 
-**test_param 数组项结构:**
+**test_param Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | stock | unknown | No | - |
 
 
-**stock 对象结构:**
+**stock Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | test_param | object[] | No | - |
 
 
-**test_param 数组项结构:**
+**test_param Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | stock | unknown | No | - |
 
 
-**stock 对象结构:**
+**stock Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | test_param | object[] | No | - |
 
 
-**test_param 数组项结构:**
+**test_param Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | stock | unknown | No | - |
 
 
-**stock 对象结构:**
+**stock Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | test_param | object[] | No | - |
 
 
-**test_param 数组项结构:**
+**test_param Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | stock | unknown | No | - |
 
 
-**stock 对象结构:**
+**stock Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

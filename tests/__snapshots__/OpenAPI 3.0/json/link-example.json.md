@@ -77,7 +77,7 @@ GET /2.0/repositories/{username}/{slug}
 | owner | object | No | - |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -137,7 +137,7 @@ GET /2.0/repositories/{username}/{slug}/pullrequests/{pid}
 | author | object | No | - |
 
 
-**repository 对象结构:**
+**repository Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -145,7 +145,7 @@ GET /2.0/repositories/{username}/{slug}/pullrequests/{pid}
 | owner | object | No | - |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -153,7 +153,7 @@ GET /2.0/repositories/{username}/{slug}/pullrequests/{pid}
 | uuid | string | No | - |
 
 
-**author 对象结构:**
+**author Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

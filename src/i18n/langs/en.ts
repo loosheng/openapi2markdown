@@ -33,4 +33,8 @@ export const en = {
   itemType: 'item type',
   none: 'None',
   unknownType: 'Unknown type',
+
+  // Nested structure labels
+  arrayItemStructure: 'Array item structure',
+  objectStructure: 'Object structure',
 } as const

@@ -55,7 +55,7 @@ https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#schema-
 | polymorphism | object | No | - |
 
 
-**category 对象结构:**
+**category Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -63,7 +63,7 @@ https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#schema-
 | name | string | No | - |
 
 
-**category_alt 对象结构:**
+**category_alt Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -71,7 +71,7 @@ https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#schema-
 | name | string | No | - |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -79,7 +79,7 @@ https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#schema-
 | name | string | No | - |
 
 
-**tags_alt 数组项结构:**
+**tags_alt Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -87,7 +87,7 @@ https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#schema-
 | name | string | No | - |
 
 
-**polymorphism 对象结构:**
+**polymorphism Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

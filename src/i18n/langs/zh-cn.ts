@@ -33,4 +33,8 @@ export const zhCN = {
   itemType: '项目类型',
   none: '无',
   unknownType: '未知类型',
+
+  // Nested structure labels
+  arrayItemStructure: '数组项结构',
+  objectStructure: '对象结构',
 } as const

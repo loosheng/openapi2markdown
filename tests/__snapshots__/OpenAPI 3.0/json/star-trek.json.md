@@ -34,7 +34,7 @@ GET /animal
 | animal | object | No | Full animal, returned when queried using UID |
 
 
-**animal 对象结构:**
+**animal Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -88,7 +88,7 @@ GET /animal/search
 | animals | object[] | No | List of animals matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -101,14 +101,14 @@ GET /animal/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -117,7 +117,7 @@ GET /animal/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**animals 数组项结构:**
+**animals Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -178,7 +178,7 @@ Unknown type
 | animals | object[] | No | List of animals matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -191,14 +191,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -207,7 +207,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**animals 数组项结构:**
+**animals Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -248,7 +248,7 @@ GET /astronomicalObject
 | astronomicalObject | object | No | Full astronomical object, returned when queried using UID |
 
 
-**astronomicalObject 对象结构:**
+**astronomicalObject Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -259,7 +259,7 @@ GET /astronomicalObject
 | astronomicalObjects | object[] | No | Astronomical objects located in this astronomical object, like planets in a star system |
 
 
-**location 对象结构:**
+**location Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -269,7 +269,7 @@ GET /astronomicalObject
 | location | object | No | Header astronomical object, embedded in other objects |
 
 
-**location 对象结构:**
+**location Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -277,7 +277,7 @@ GET /astronomicalObject
 | name | string | Yes | Astronomical object name |
 
 
-**astronomicalObjects 数组项结构:**
+**astronomicalObjects Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -287,7 +287,7 @@ GET /astronomicalObject
 | location | object | No | Header astronomical object, embedded in other objects |
 
 
-**location 对象结构:**
+**location Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -336,7 +336,7 @@ GET /astronomicalObject/search
 | astronomicalObjects | object[] | No | List of astronomical objects matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -349,14 +349,14 @@ GET /astronomicalObject/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -365,7 +365,7 @@ GET /astronomicalObject/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**astronomicalObjects 数组项结构:**
+**astronomicalObjects Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -375,7 +375,7 @@ GET /astronomicalObject/search
 | location | object | No | Header astronomical object, embedded in other objects |
 
 
-**location 对象结构:**
+**location Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -431,7 +431,7 @@ Unknown type
 | astronomicalObjects | object[] | No | List of astronomical objects matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -444,14 +444,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -460,7 +460,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**astronomicalObjects 数组项结构:**
+**astronomicalObjects Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -470,7 +470,7 @@ Unknown type
 | location | object | No | Header astronomical object, embedded in other objects |
 
 
-**location 对象结构:**
+**location Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -506,7 +506,7 @@ GET /book
 | book | object | No | Full book, returned when queried using UID |
 
 
-**book 对象结构:**
+**book Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -547,7 +547,7 @@ GET /book
 | bookCollections | object[] | No | Book collections this book is included in |
 
 
-**bookSeries 数组项结构:**
+**bookSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -564,7 +564,7 @@ GET /book
 | eBookSeries | boolean | No | Whether it's a e-book series |
 
 
-**authors 数组项结构:**
+**authors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -633,7 +633,7 @@ GET /book
 | writer | boolean | No | Whether this person is a writer |
 
 
-**artists 数组项结构:**
+**artists Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -702,7 +702,7 @@ GET /book
 | writer | boolean | No | Whether this person is a writer |
 
 
-**editors 数组项结构:**
+**editors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -771,7 +771,7 @@ GET /book
 | writer | boolean | No | Whether this person is a writer |
 
 
-**audiobookNarrators 数组项结构:**
+**audiobookNarrators Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -840,7 +840,7 @@ GET /book
 | writer | boolean | No | Whether this person is a writer |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -865,7 +865,7 @@ GET /book
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**audiobookPublishers 数组项结构:**
+**audiobookPublishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -890,7 +890,7 @@ GET /book
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -920,7 +920,7 @@ GET /book
 | alternateReality | boolean | No | Whether this character is from alternate reality |
 
 
-**references 数组项结构:**
+**references Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -929,7 +929,7 @@ GET /book
 | referenceNumber | string | No | Reference number |
 
 
-**audiobookReferences 数组项结构:**
+**audiobookReferences Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -938,7 +938,7 @@ GET /book
 | referenceNumber | string | No | Reference number |
 
 
-**bookCollections 数组项结构:**
+**bookCollections Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -995,7 +995,7 @@ GET /book/search
 | books | object[] | No | List of books matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1008,14 +1008,14 @@ GET /book/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1024,7 +1024,7 @@ GET /book/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**books 数组项结构:**
+**books Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1102,7 +1102,7 @@ Unknown type
 | books | object[] | No | List of books matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1115,14 +1115,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1131,7 +1131,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**books 数组项结构:**
+**books Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1189,7 +1189,7 @@ GET /bookCollection
 | bookCollection | object | No | Full book collection, returned when queried using UID |
 
 
-**bookCollection 对象结构:**
+**bookCollection Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1213,7 +1213,7 @@ GET /bookCollection
 | books | object[] | No | Books included in this book collection |
 
 
-**bookSeries 数组项结构:**
+**bookSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1230,7 +1230,7 @@ GET /bookCollection
 | eBookSeries | boolean | No | Whether it's a e-book series |
 
 
-**authors 数组项结构:**
+**authors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1299,7 +1299,7 @@ GET /bookCollection
 | writer | boolean | No | Whether this person is a writer |
 
 
-**artists 数组项结构:**
+**artists Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1368,7 +1368,7 @@ GET /bookCollection
 | writer | boolean | No | Whether this person is a writer |
 
 
-**editors 数组项结构:**
+**editors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1437,7 +1437,7 @@ GET /bookCollection
 | writer | boolean | No | Whether this person is a writer |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1462,7 +1462,7 @@ GET /bookCollection
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1492,7 +1492,7 @@ GET /bookCollection
 | alternateReality | boolean | No | Whether this character is from alternate reality |
 
 
-**references 数组项结构:**
+**references Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1501,7 +1501,7 @@ GET /bookCollection
 | referenceNumber | string | No | Reference number |
 
 
-**books 数组项结构:**
+**books Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1572,7 +1572,7 @@ GET /bookCollection/search
 | bookCollections | object[] | No | List of book collections matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1585,14 +1585,14 @@ GET /bookCollection/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1601,7 +1601,7 @@ GET /bookCollection/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**bookCollections 数组项结构:**
+**bookCollections Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1665,7 +1665,7 @@ Unknown type
 | bookCollections | object[] | No | List of book collections matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1678,14 +1678,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1694,7 +1694,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**bookCollections 数组项结构:**
+**bookCollections Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1738,7 +1738,7 @@ GET /bookSeries
 | bookSeries | object | No | Full book series, returned when queried using UID |
 
 
-**bookSeries 对象结构:**
+**bookSeries Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1759,7 +1759,7 @@ GET /bookSeries
 | books | object[] | No | Books included in this book series |
 
 
-**parentSeries 数组项结构:**
+**parentSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1776,7 +1776,7 @@ GET /bookSeries
 | eBookSeries | boolean | No | Whether it's a e-book series |
 
 
-**childSeries 数组项结构:**
+**childSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1793,7 +1793,7 @@ GET /bookSeries
 | eBookSeries | boolean | No | Whether it's a e-book series |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1818,7 +1818,7 @@ GET /bookSeries
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**books 数组项结构:**
+**books Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1889,7 +1889,7 @@ GET /bookSeries/search
 | bookSeries | object[] | No | List of book series matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1902,14 +1902,14 @@ GET /bookSeries/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1918,7 +1918,7 @@ GET /bookSeries/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**bookSeries 数组项结构:**
+**bookSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1983,7 +1983,7 @@ Unknown type
 | bookSeries | object[] | No | List of book series matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -1996,14 +1996,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2012,7 +2012,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**bookSeries 数组项结构:**
+**bookSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2057,7 +2057,7 @@ GET /character
 | character | object | No | Full character, returned when queried using UID |
 
 
-**character 对象结构:**
+**character Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2095,7 +2095,7 @@ GET /character
 | organizations | object[] | No | Organizations this character has affiliation with |
 
 
-**performers 数组项结构:**
+**performers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2122,7 +2122,7 @@ GET /character
 | voyPerformer | boolean | No | Whether it's a performer that appeared in Star Trek: Voyager |
 
 
-**episodes 数组项结构:**
+**episodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2145,7 +2145,7 @@ GET /character
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2153,7 +2153,7 @@ GET /character
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2161,7 +2161,7 @@ GET /character
 | title | string | Yes | Season title |
 
 
-**movies 数组项结构:**
+**movies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2185,7 +2185,7 @@ GET /character
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2193,7 +2193,7 @@ GET /character
 | name | string | Yes | Staff name |
 
 
-**characterSpecies 数组项结构:**
+**characterSpecies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2203,7 +2203,7 @@ GET /character
 | denominator | integer | No | Denominator |
 
 
-**characterRelations 数组项结构:**
+**characterRelations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2212,7 +2212,7 @@ GET /character
 | target | object | No | Header character, embedded in other objects |
 
 
-**source 对象结构:**
+**source Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2220,7 +2220,7 @@ GET /character
 | name | string | Yes | Character name |
 
 
-**target 对象结构:**
+**target Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2228,7 +2228,7 @@ GET /character
 | name | string | Yes | Character name |
 
 
-**titles 数组项结构:**
+**titles Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2241,7 +2241,7 @@ GET /character
 | mirror | boolean | No | Whether this title is from mirror universe |
 
 
-**occupations 数组项结构:**
+**occupations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2252,7 +2252,7 @@ GET /character
 | scientificOccupation | boolean | No | Whether it's a scientific occupation |
 
 
-**organizations 数组项结构:**
+**organizations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2313,7 +2313,7 @@ GET /character/search
 | characters | object[] | No | List of characters matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2326,14 +2326,14 @@ GET /character/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2342,7 +2342,7 @@ GET /character/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2420,7 +2420,7 @@ Unknown type
 | characters | object[] | No | List of characters matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2433,14 +2433,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2449,7 +2449,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2507,7 +2507,7 @@ GET /comics
 | comics | object | No | Full comics, returned when queried using UID |
 
 
-**comics 对象结构:**
+**comics Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2537,7 +2537,7 @@ GET /comics
 | comicCollections | object[] | No | Comic collections this comics is included in |
 
 
-**comicSeries 数组项结构:**
+**comicSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2558,7 +2558,7 @@ GET /comics
 | photonovelSeries | boolean | No | Whether it's a photonovel series |
 
 
-**writers 数组项结构:**
+**writers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2627,7 +2627,7 @@ GET /comics
 | writer | boolean | No | Whether this person is a writer |
 
 
-**artists 数组项结构:**
+**artists Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2696,7 +2696,7 @@ GET /comics
 | writer | boolean | No | Whether this person is a writer |
 
 
-**editors 数组项结构:**
+**editors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2765,7 +2765,7 @@ GET /comics
 | writer | boolean | No | Whether this person is a writer |
 
 
-**staff 数组项结构:**
+**staff Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2834,7 +2834,7 @@ GET /comics
 | writer | boolean | No | Whether this person is a writer |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2859,7 +2859,7 @@ GET /comics
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2889,7 +2889,7 @@ GET /comics
 | alternateReality | boolean | No | Whether this character is from alternate reality |
 
 
-**references 数组项结构:**
+**references Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2898,7 +2898,7 @@ GET /comics
 | referenceNumber | string | No | Reference number |
 
 
-**comicCollections 数组项结构:**
+**comicCollections Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2959,7 +2959,7 @@ GET /comics/search
 | comics | object[] | No | List of comics matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2972,14 +2972,14 @@ GET /comics/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -2988,7 +2988,7 @@ GET /comics/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**comics 数组项结构:**
+**comics Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3057,7 +3057,7 @@ Unknown type
 | comics | object[] | No | List of comics matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3070,14 +3070,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3086,7 +3086,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**comics 数组项结构:**
+**comics Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3135,7 +3135,7 @@ GET /comicCollection
 | comicCollection | object | No | Full comic collection, returned when queried using UID |
 
 
-**comicCollection 对象结构:**
+**comicCollection Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3164,7 +3164,7 @@ GET /comicCollection
 | comics | object[] | No | Comics included in this comic collection |
 
 
-**comicSeries 数组项结构:**
+**comicSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3185,7 +3185,7 @@ GET /comicCollection
 | photonovelSeries | boolean | No | Whether it's a photonovel series |
 
 
-**writers 数组项结构:**
+**writers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3254,7 +3254,7 @@ GET /comicCollection
 | writer | boolean | No | Whether this person is a writer |
 
 
-**artists 数组项结构:**
+**artists Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3323,7 +3323,7 @@ GET /comicCollection
 | writer | boolean | No | Whether this person is a writer |
 
 
-**editors 数组项结构:**
+**editors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3392,7 +3392,7 @@ GET /comicCollection
 | writer | boolean | No | Whether this person is a writer |
 
 
-**staff 数组项结构:**
+**staff Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3461,7 +3461,7 @@ GET /comicCollection
 | writer | boolean | No | Whether this person is a writer |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3486,7 +3486,7 @@ GET /comicCollection
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3516,7 +3516,7 @@ GET /comicCollection
 | alternateReality | boolean | No | Whether this character is from alternate reality |
 
 
-**references 数组项结构:**
+**references Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3525,7 +3525,7 @@ GET /comicCollection
 | referenceNumber | string | No | Reference number |
 
 
-**comics 数组项结构:**
+**comics Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3587,7 +3587,7 @@ GET /comicCollection/search
 | comicCollections | object[] | No | List of comic collections matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3600,14 +3600,14 @@ GET /comicCollection/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3616,7 +3616,7 @@ GET /comicCollection/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**comicCollections 数组项结构:**
+**comicCollections Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3684,7 +3684,7 @@ Unknown type
 | comicCollections | object[] | No | List of comic collections matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3697,14 +3697,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3713,7 +3713,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**comicCollections 数组项结构:**
+**comicCollections Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3761,7 +3761,7 @@ GET /comicSeries
 | comicSeries | object | No | Full comic series, returned when queried using UID |
 
 
-**comicSeries 对象结构:**
+**comicSeries Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3786,7 +3786,7 @@ GET /comicSeries
 | comics | object[] | No | Comics included in this comic series |
 
 
-**parentSeries 数组项结构:**
+**parentSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3807,7 +3807,7 @@ GET /comicSeries
 | photonovelSeries | boolean | No | Whether it's a photonovel series |
 
 
-**childSeries 数组项结构:**
+**childSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3828,7 +3828,7 @@ GET /comicSeries
 | photonovelSeries | boolean | No | Whether it's a photonovel series |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3853,7 +3853,7 @@ GET /comicSeries
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**comics 数组项结构:**
+**comics Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3915,7 +3915,7 @@ GET /comicSeries/search
 | comicSeries | object[] | No | List of comic series matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3928,14 +3928,14 @@ GET /comicSeries/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -3944,7 +3944,7 @@ GET /comicSeries/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**comicSeries 数组项结构:**
+**comicSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4013,7 +4013,7 @@ Unknown type
 | comicSeries | object[] | No | List of comic series matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4026,14 +4026,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4042,7 +4042,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**comicSeries 数组项结构:**
+**comicSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4091,7 +4091,7 @@ GET /comicStrip
 | comicStrip | object | No | Full comic strip, returned when queried using UID |
 
 
-**comicStrip 对象结构:**
+**comicStrip Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4113,7 +4113,7 @@ GET /comicStrip
 | characters | object[] | No | Characters appearing in the comic strip |
 
 
-**comicSeries 数组项结构:**
+**comicSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4134,7 +4134,7 @@ GET /comicStrip
 | photonovelSeries | boolean | No | Whether it's a photonovel series |
 
 
-**writers 数组项结构:**
+**writers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4203,7 +4203,7 @@ GET /comicStrip
 | writer | boolean | No | Whether this person is a writer |
 
 
-**artists 数组项结构:**
+**artists Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4272,7 +4272,7 @@ GET /comicStrip
 | writer | boolean | No | Whether this person is a writer |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4343,7 +4343,7 @@ GET /comicStrip/search
 | comicStrips | object[] | No | List of comic strips matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4356,14 +4356,14 @@ GET /comicStrip/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4372,7 +4372,7 @@ GET /comicStrip/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**comicStrips 数组项结构:**
+**comicStrips Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4438,7 +4438,7 @@ Unknown type
 | comicStrips | object[] | No | List of comic strips matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4451,14 +4451,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4467,7 +4467,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**comicStrips 数组项结构:**
+**comicStrips Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4513,7 +4513,7 @@ GET /company
 | company | object | No | Full company, returned when queried using UID |
 
 
-**company 对象结构:**
+**company Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4579,7 +4579,7 @@ GET /company/search
 | companies | object[] | No | List of companies matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4592,14 +4592,14 @@ GET /company/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4608,7 +4608,7 @@ GET /company/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**companies 数组项结构:**
+**companies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4681,7 +4681,7 @@ Unknown type
 | companies | object[] | No | List of companies matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4694,14 +4694,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4710,7 +4710,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**companies 数组项结构:**
+**companies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4763,7 +4763,7 @@ GET /conflict
 | conflict | object | No | Base conflict, returned in search results |
 
 
-**conflict 对象结构:**
+**conflict Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4783,7 +4783,7 @@ GET /conflict
 | secondSideCommanders | object[] | No | Commanders involved in conflict on second side |
 
 
-**locations 数组项结构:**
+**locations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4814,7 +4814,7 @@ GET /conflict
 | alternateReality | boolean | No | Whether this location is from alternate reality |
 
 
-**firstSideBelligerents 数组项结构:**
+**firstSideBelligerents Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4834,7 +4834,7 @@ GET /conflict
 | alternateReality | boolean | No | Whether this location is from alternate reality |
 
 
-**firstSideCommanders 数组项结构:**
+**firstSideCommanders Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4864,7 +4864,7 @@ GET /conflict
 | alternateReality | boolean | No | Whether this character is from alternate reality |
 
 
-**secondSideBelligerents 数组项结构:**
+**secondSideBelligerents Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4884,7 +4884,7 @@ GET /conflict
 | alternateReality | boolean | No | Whether this location is from alternate reality |
 
 
-**secondSideCommanders 数组项结构:**
+**secondSideCommanders Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4955,7 +4955,7 @@ GET /conflict/search
 | conflicts | object[] | No | List of conflicts matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4968,14 +4968,14 @@ GET /conflict/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -4984,7 +4984,7 @@ GET /conflict/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**conflicts 数组项结构:**
+**conflicts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5047,7 +5047,7 @@ Unknown type
 | conflicts | object[] | No | List of conflicts matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5060,14 +5060,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5076,7 +5076,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**conflicts 数组项结构:**
+**conflicts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5119,7 +5119,7 @@ GET /element
 | element | object | No | Full element, returned when queried using UID |
 
 
-**element 对象结构:**
+**element Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5178,7 +5178,7 @@ GET /element/search
 | elements | object[] | No | List of elements matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5191,14 +5191,14 @@ GET /element/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5207,7 +5207,7 @@ GET /element/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**elements 数组项结构:**
+**elements Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5273,7 +5273,7 @@ Unknown type
 | elements | object[] | No | List of elements matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5286,14 +5286,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5302,7 +5302,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**elements 数组项结构:**
+**elements Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5348,7 +5348,7 @@ GET /episode
 | episode | object | No | Full episode, returned when queried using UID |
 
 
-**episode 对象结构:**
+**episode Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5379,7 +5379,7 @@ GET /episode
 | characters | object[] | No | Characters appearing in the episode |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5397,7 +5397,7 @@ GET /episode
 | originalBroadcaster | object | No | Header company, embedded in other objects |
 
 
-**productionCompany 对象结构:**
+**productionCompany Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5405,7 +5405,7 @@ GET /episode
 | name | string | Yes | Company title |
 
 
-**originalBroadcaster 对象结构:**
+**originalBroadcaster Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5413,7 +5413,7 @@ GET /episode
 | name | string | Yes | Company title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5424,7 +5424,7 @@ GET /episode
 | numberOfEpisodes | integer | No | Number of episodes in this season |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5432,7 +5432,7 @@ GET /episode
 | title | string | Yes | Series title |
 
 
-**writers 数组项结构:**
+**writers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5501,7 +5501,7 @@ GET /episode
 | writer | boolean | No | Whether this person is a writer |
 
 
-**teleplayAuthors 数组项结构:**
+**teleplayAuthors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5570,7 +5570,7 @@ GET /episode
 | writer | boolean | No | Whether this person is a writer |
 
 
-**storyAuthors 数组项结构:**
+**storyAuthors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5639,7 +5639,7 @@ GET /episode
 | writer | boolean | No | Whether this person is a writer |
 
 
-**directors 数组项结构:**
+**directors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5708,7 +5708,7 @@ GET /episode
 | writer | boolean | No | Whether this person is a writer |
 
 
-**performers 数组项结构:**
+**performers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5735,7 +5735,7 @@ GET /episode
 | voyPerformer | boolean | No | Whether it's a performer that appeared in Star Trek: Voyager |
 
 
-**stuntPerformers 数组项结构:**
+**stuntPerformers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5762,7 +5762,7 @@ GET /episode
 | voyPerformer | boolean | No | Whether it's a performer that appeared in Star Trek: Voyager |
 
 
-**standInPerformers 数组项结构:**
+**standInPerformers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5789,7 +5789,7 @@ GET /episode
 | voyPerformer | boolean | No | Whether it's a performer that appeared in Star Trek: Voyager |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5860,7 +5860,7 @@ GET /episode/search
 | episodes | object[] | No | List of episodes matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5873,14 +5873,14 @@ GET /episode/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5889,7 +5889,7 @@ GET /episode/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**episodes 数组项结构:**
+**episodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5912,7 +5912,7 @@ GET /episode/search
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5920,7 +5920,7 @@ GET /episode/search
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5976,7 +5976,7 @@ Unknown type
 | episodes | object[] | No | List of episodes matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -5989,14 +5989,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6005,7 +6005,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**episodes 数组项结构:**
+**episodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6028,7 +6028,7 @@ Unknown type
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6036,7 +6036,7 @@ Unknown type
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6072,7 +6072,7 @@ GET /food
 | food | object | No | Full food, returned when queried using UID |
 
 
-**food 对象结构:**
+**food Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6131,7 +6131,7 @@ GET /food/search
 | foods | object[] | No | List of foods matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6144,14 +6144,14 @@ GET /food/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6160,7 +6160,7 @@ GET /food/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**foods 数组项结构:**
+**foods Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6226,7 +6226,7 @@ Unknown type
 | foods | object[] | No | List of foods matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6239,14 +6239,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6255,7 +6255,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**foods 数组项结构:**
+**foods Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6301,7 +6301,7 @@ GET /literature
 | literature | object | No | Full literature, returned when queried using UID |
 
 
-**literature 对象结构:**
+**literature Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6356,7 +6356,7 @@ GET /literature/search
 | literature | object[] | No | List of literature matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6369,14 +6369,14 @@ GET /literature/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6385,7 +6385,7 @@ GET /literature/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**literature 数组项结构:**
+**literature Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6447,7 +6447,7 @@ Unknown type
 | literature | object[] | No | List of literature matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6460,14 +6460,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6476,7 +6476,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**literature 数组项结构:**
+**literature Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6518,7 +6518,7 @@ GET /location
 | location | object | No | Full location, returned when queried using UID |
 
 
-**location 对象结构:**
+**location Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6590,7 +6590,7 @@ GET /location/search
 | locations | object[] | No | List of locations matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6603,14 +6603,14 @@ GET /location/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6619,7 +6619,7 @@ GET /location/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**locations 数组项结构:**
+**locations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6698,7 +6698,7 @@ Unknown type
 | locations | object[] | No | List of locations matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6711,14 +6711,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6727,7 +6727,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**locations 数组项结构:**
+**locations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6786,7 +6786,7 @@ GET /magazine
 | magazine | object | No | Full magazine, returned when queried using UID |
 
 
-**magazine 对象结构:**
+**magazine Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6805,7 +6805,7 @@ GET /magazine
 | publishers | object[] | No | Magazine publishers |
 
 
-**magazineSeries 数组项结构:**
+**magazineSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6818,7 +6818,7 @@ GET /magazine
 | numberOfIssues | integer | No | Number of issues |
 
 
-**editors 数组项结构:**
+**editors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6887,7 +6887,7 @@ GET /magazine
 | writer | boolean | No | Whether this person is a writer |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6953,7 +6953,7 @@ GET /magazine/search
 | magazines | object[] | No | List of magazines matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6966,14 +6966,14 @@ GET /magazine/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -6982,7 +6982,7 @@ GET /magazine/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**magazines 数组项结构:**
+**magazines Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7046,7 +7046,7 @@ Unknown type
 | magazines | object[] | No | List of magazines matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7059,14 +7059,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7075,7 +7075,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**magazines 数组项结构:**
+**magazines Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7119,7 +7119,7 @@ GET /magazineSeries
 | magazineSeries | object | No | Full magazine series, returned when queried using UID |
 
 
-**magazineSeries 对象结构:**
+**magazineSeries Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7135,7 +7135,7 @@ GET /magazineSeries
 | magazines | object[] | No | Magazines included in this magazine series |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7160,7 +7160,7 @@ GET /magazineSeries
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**editors 数组项结构:**
+**editors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7229,7 +7229,7 @@ GET /magazineSeries
 | writer | boolean | No | Whether this person is a writer |
 
 
-**magazines 数组项结构:**
+**magazines Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7286,7 +7286,7 @@ GET /magazineSeries/search
 | magazineSeries | object[] | No | List of magazine series matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7299,14 +7299,14 @@ GET /magazineSeries/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7315,7 +7315,7 @@ GET /magazineSeries/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**magazineSeries 数组项结构:**
+**magazineSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7376,7 +7376,7 @@ Unknown type
 | magazineSeries | object[] | No | List of magazine series matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7389,14 +7389,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7405,7 +7405,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**magazineSeries 数组项结构:**
+**magazineSeries Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7446,7 +7446,7 @@ GET /material
 | material | object | No | Full material, returned when queried using UID |
 
 
-**material 对象结构:**
+**material Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7505,7 +7505,7 @@ GET /material/search
 | materials | object[] | No | List of materials matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7518,14 +7518,14 @@ GET /material/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7534,7 +7534,7 @@ GET /material/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**materials 数组项结构:**
+**materials Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7600,7 +7600,7 @@ Unknown type
 | materials | object[] | No | List of materials matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7613,14 +7613,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7629,7 +7629,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**materials 数组项结构:**
+**materials Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7675,7 +7675,7 @@ GET /medicalCondition
 | medicalCondition | object | No | Full medical condition, returned when queried using UID |
 
 
-**medicalCondition 对象结构:**
+**medicalCondition Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7725,7 +7725,7 @@ GET /medicalCondition/search
 | medicalConditions | object[] | No | List of medical conditions matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7738,14 +7738,14 @@ GET /medicalCondition/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7754,7 +7754,7 @@ GET /medicalCondition/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**medicalConditions 数组项结构:**
+**medicalConditions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7811,7 +7811,7 @@ Unknown type
 | medicalConditions | object[] | No | List of medical conditions matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7824,14 +7824,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7840,7 +7840,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**medicalConditions 数组项结构:**
+**medicalConditions Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7877,7 +7877,7 @@ GET /movie
 | movie | object | No | Full movie, returned when queried using UID |
 
 
-**movie 对象结构:**
+**movie Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7911,7 +7911,7 @@ GET /movie
 | characters | object[] | No | Characters appearing in the movie |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -7980,7 +7980,7 @@ GET /movie
 | writer | boolean | No | Whether this person is a writer |
 
 
-**writers 数组项结构:**
+**writers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8049,7 +8049,7 @@ GET /movie
 | writer | boolean | No | Whether this person is a writer |
 
 
-**screenplayAuthors 数组项结构:**
+**screenplayAuthors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8118,7 +8118,7 @@ GET /movie
 | writer | boolean | No | Whether this person is a writer |
 
 
-**storyAuthors 数组项结构:**
+**storyAuthors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8187,7 +8187,7 @@ GET /movie
 | writer | boolean | No | Whether this person is a writer |
 
 
-**directors 数组项结构:**
+**directors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8256,7 +8256,7 @@ GET /movie
 | writer | boolean | No | Whether this person is a writer |
 
 
-**producers 数组项结构:**
+**producers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8325,7 +8325,7 @@ GET /movie
 | writer | boolean | No | Whether this person is a writer |
 
 
-**staff 数组项结构:**
+**staff Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8394,7 +8394,7 @@ GET /movie
 | writer | boolean | No | Whether this person is a writer |
 
 
-**performers 数组项结构:**
+**performers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8421,7 +8421,7 @@ GET /movie
 | voyPerformer | boolean | No | Whether it's a performer that appeared in Star Trek: Voyager |
 
 
-**stuntPerformers 数组项结构:**
+**stuntPerformers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8448,7 +8448,7 @@ GET /movie
 | voyPerformer | boolean | No | Whether it's a performer that appeared in Star Trek: Voyager |
 
 
-**standInPerformers 数组项结构:**
+**standInPerformers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8475,7 +8475,7 @@ GET /movie
 | voyPerformer | boolean | No | Whether it's a performer that appeared in Star Trek: Voyager |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8546,7 +8546,7 @@ GET /movie/search
 | movies | object[] | No | List of movies matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8559,14 +8559,14 @@ GET /movie/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8575,7 +8575,7 @@ GET /movie/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**movies 数组项结构:**
+**movies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8599,7 +8599,7 @@ GET /movie/search
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8655,7 +8655,7 @@ Unknown type
 | movies | object[] | No | List of movies matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8668,14 +8668,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8684,7 +8684,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**movies 数组项结构:**
+**movies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8708,7 +8708,7 @@ Unknown type
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8744,7 +8744,7 @@ GET /occupation
 | occupation | object | No | Full occupation, returned when queried using UID |
 
 
-**occupation 对象结构:**
+**occupation Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8756,7 +8756,7 @@ GET /occupation
 | characters | object[] | No | Characters with this occupation |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8827,7 +8827,7 @@ GET /occupation/search
 | occupations | object[] | No | List of occupations matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8840,14 +8840,14 @@ GET /occupation/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8856,7 +8856,7 @@ GET /occupation/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**occupations 数组项结构:**
+**occupations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8915,7 +8915,7 @@ Unknown type
 | occupations | object[] | No | List of occupations matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8928,14 +8928,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8944,7 +8944,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**occupations 数组项结构:**
+**occupations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -8983,7 +8983,7 @@ GET /organization
 | organization | object | No | Full organization, returned when queried using UID |
 
 
-**organization 对象结构:**
+**organization Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9004,7 +9004,7 @@ GET /organization
 | characters | object[] | No | Characters belonging to this organization |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9075,7 +9075,7 @@ GET /organization/search
 | organizations | object[] | No | List of organizations matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9088,14 +9088,14 @@ GET /organization/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9104,7 +9104,7 @@ GET /organization/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**organizations 数组项结构:**
+**organizations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9172,7 +9172,7 @@ Unknown type
 | organizations | object[] | No | List of organizations matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9185,14 +9185,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9201,7 +9201,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**organizations 数组项结构:**
+**organizations Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9249,7 +9249,7 @@ GET /performer
 | performer | object | No | Full performer, returned when queried using UID |
 
 
-**performer 对象结构:**
+**performer Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9283,7 +9283,7 @@ GET /performer
 | characters | object[] | No | Characters played by this performer |
 
 
-**episodesPerformances 数组项结构:**
+**episodesPerformances Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9306,7 +9306,7 @@ GET /performer
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9314,7 +9314,7 @@ GET /performer
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9322,7 +9322,7 @@ GET /performer
 | title | string | Yes | Season title |
 
 
-**episodesStuntPerformances 数组项结构:**
+**episodesStuntPerformances Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9345,7 +9345,7 @@ GET /performer
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9353,7 +9353,7 @@ GET /performer
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9361,7 +9361,7 @@ GET /performer
 | title | string | Yes | Season title |
 
 
-**episodesStandInPerformances 数组项结构:**
+**episodesStandInPerformances Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9384,7 +9384,7 @@ GET /performer
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9392,7 +9392,7 @@ GET /performer
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9400,7 +9400,7 @@ GET /performer
 | title | string | Yes | Season title |
 
 
-**moviesPerformances 数组项结构:**
+**moviesPerformances Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9424,7 +9424,7 @@ GET /performer
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9432,7 +9432,7 @@ GET /performer
 | name | string | Yes | Staff name |
 
 
-**moviesStuntPerformances 数组项结构:**
+**moviesStuntPerformances Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9456,7 +9456,7 @@ GET /performer
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9464,7 +9464,7 @@ GET /performer
 | name | string | Yes | Staff name |
 
 
-**moviesStandInPerformances 数组项结构:**
+**moviesStandInPerformances Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9488,7 +9488,7 @@ GET /performer
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9496,7 +9496,7 @@ GET /performer
 | name | string | Yes | Staff name |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9567,7 +9567,7 @@ GET /performer/search
 | performers | object[] | No | List of performers matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9580,14 +9580,14 @@ GET /performer/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9596,7 +9596,7 @@ GET /performer/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**performers 数组项结构:**
+**performers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9671,7 +9671,7 @@ Unknown type
 | performers | object[] | No | List of performers matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9684,14 +9684,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9700,7 +9700,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**performers 数组项结构:**
+**performers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9755,7 +9755,7 @@ GET /season
 | season | object | No | Full location, returned when queried using UID |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9767,7 +9767,7 @@ GET /season
 | episodes | object[] | No | Episodes in this season |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9785,7 +9785,7 @@ GET /season
 | originalBroadcaster | object | No | Header company, embedded in other objects |
 
 
-**productionCompany 对象结构:**
+**productionCompany Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9793,7 +9793,7 @@ GET /season
 | name | string | Yes | Company title |
 
 
-**originalBroadcaster 对象结构:**
+**originalBroadcaster Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9801,7 +9801,7 @@ GET /season
 | name | string | Yes | Company title |
 
 
-**episodes 数组项结构:**
+**episodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9824,7 +9824,7 @@ GET /season
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9832,7 +9832,7 @@ GET /season
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9881,7 +9881,7 @@ GET /season/search
 | seasons | object[] | No | List of seasons matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9894,14 +9894,14 @@ GET /season/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9910,7 +9910,7 @@ GET /season/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**seasons 数组项结构:**
+**seasons Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9921,7 +9921,7 @@ GET /season/search
 | numberOfEpisodes | integer | No | Number of episodes in this season |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9977,7 +9977,7 @@ Unknown type
 | seasons | object[] | No | List of seasons matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -9990,14 +9990,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10006,7 +10006,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**seasons 数组项结构:**
+**seasons Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10017,7 +10017,7 @@ Unknown type
 | numberOfEpisodes | integer | No | Number of episodes in this season |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10053,7 +10053,7 @@ GET /series
 | series | object | No | Full series, returned when queried using UID |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10073,7 +10073,7 @@ GET /series
 | seasons | object[] | No | Seasons in the series |
 
 
-**productionCompany 对象结构:**
+**productionCompany Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10098,7 +10098,7 @@ GET /series
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**originalBroadcaster 对象结构:**
+**originalBroadcaster Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10123,7 +10123,7 @@ GET /series
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**episodes 数组项结构:**
+**episodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10146,7 +10146,7 @@ GET /series
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10154,7 +10154,7 @@ GET /series
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10162,7 +10162,7 @@ GET /series
 | title | string | Yes | Season title |
 
 
-**seasons 数组项结构:**
+**seasons Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10173,7 +10173,7 @@ GET /series
 | numberOfEpisodes | integer | No | Number of episodes in this season |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10222,7 +10222,7 @@ GET /series/search
 | series | object[] | No | List of series matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10235,14 +10235,14 @@ GET /series/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10251,7 +10251,7 @@ GET /series/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**series 数组项结构:**
+**series Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10269,7 +10269,7 @@ GET /series/search
 | originalBroadcaster | object | No | Header company, embedded in other objects |
 
 
-**productionCompany 对象结构:**
+**productionCompany Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10277,7 +10277,7 @@ GET /series/search
 | name | string | Yes | Company title |
 
 
-**originalBroadcaster 对象结构:**
+**originalBroadcaster Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10333,7 +10333,7 @@ Unknown type
 | series | object[] | No | List of series matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10346,14 +10346,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10362,7 +10362,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**series 数组项结构:**
+**series Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10380,7 +10380,7 @@ Unknown type
 | originalBroadcaster | object | No | Header company, embedded in other objects |
 
 
-**productionCompany 对象结构:**
+**productionCompany Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10388,7 +10388,7 @@ Unknown type
 | name | string | Yes | Company title |
 
 
-**originalBroadcaster 对象结构:**
+**originalBroadcaster Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10424,7 +10424,7 @@ GET /soundtrack
 | soundtrack | object | No | Full soundtrack, returned when queried using UID |
 
 
-**soundtrack 对象结构:**
+**soundtrack Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10439,7 +10439,7 @@ GET /soundtrack
 | references | object[] | No | References |
 
 
-**labels 数组项结构:**
+**labels Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10464,7 +10464,7 @@ GET /soundtrack
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**composers 数组项结构:**
+**composers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10533,7 +10533,7 @@ GET /soundtrack
 | writer | boolean | No | Whether this person is a writer |
 
 
-**contributors 数组项结构:**
+**contributors Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10602,7 +10602,7 @@ GET /soundtrack
 | writer | boolean | No | Whether this person is a writer |
 
 
-**orchestrators 数组项结构:**
+**orchestrators Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10671,7 +10671,7 @@ GET /soundtrack
 | writer | boolean | No | Whether this person is a writer |
 
 
-**references 数组项结构:**
+**references Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10721,7 +10721,7 @@ GET /soundtrack/search
 | soundtracks | object[] | No | List of soundtracks matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10734,14 +10734,14 @@ GET /soundtrack/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10750,7 +10750,7 @@ GET /soundtrack/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**soundtracks 数组项结构:**
+**soundtracks Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10808,7 +10808,7 @@ Unknown type
 | soundtracks | object[] | No | List of soundtracks matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10821,14 +10821,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10837,7 +10837,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**soundtracks 数组项结构:**
+**soundtracks Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10875,7 +10875,7 @@ GET /spacecraft
 | spacecraft | object | No | Full spacecraft, returned when queried using UID |
 
 
-**spacecraft 对象结构:**
+**spacecraft Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10890,7 +10890,7 @@ GET /spacecraft
 | spacecraftTypes | object[] | No | Spacecraft types |
 
 
-**spacecraftClass 对象结构:**
+**spacecraftClass Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10907,7 +10907,7 @@ GET /spacecraft
 | affiliation | object | No | Header organization, embedded in other objects |
 
 
-**species 对象结构:**
+**species Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10915,7 +10915,7 @@ GET /spacecraft
 | name | string | Yes | Species name |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10923,7 +10923,7 @@ GET /spacecraft
 | name | string | Yes | Organization name |
 
 
-**operator 对象结构:**
+**operator Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10931,7 +10931,7 @@ GET /spacecraft
 | name | string | Yes | Organization name |
 
 
-**affiliation 对象结构:**
+**affiliation Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10939,27 +10939,7 @@ GET /spacecraft
 | name | string | Yes | Organization name |
 
 
-**owner 对象结构:**
-
-| Name | Type | Required | Description |
-| ---- | ---- | -------- | ----------- |
-| uid | string | Yes | Organization unique ID |
-| name | string | Yes | Organization name |
-| government | boolean | No | Whether it's a government |
-| intergovernmentalOrganization | boolean | No | Whether it's an intergovernmental organization |
-| researchOrganization | boolean | No | Whether it's a research organization |
-| sportOrganization | boolean | No | Whether it's a sport organization |
-| medicalOrganization | boolean | No | Whether it's a medical organization |
-| militaryOrganization | boolean | No | Whether it's a military organization |
-| militaryUnit | boolean | No | Whether it's a military unit |
-| governmentAgency | boolean | No | Whether it's a government agency |
-| lawEnforcementAgency | boolean | No | Whether it's a law enforcement agency |
-| prisonOrPenalColony | boolean | No | Whether it's a prison or penal colony |
-| mirror | boolean | No | Whether this organization is from mirror universe |
-| alternateReality | boolean | No | Whether this location is from alternate reality |
-
-
-**operator 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -10979,7 +10959,27 @@ GET /spacecraft
 | alternateReality | boolean | No | Whether this location is from alternate reality |
 
 
-**spacecraftTypes 数组项结构:**
+**operator Object structure:**
+
+| Name | Type | Required | Description |
+| ---- | ---- | -------- | ----------- |
+| uid | string | Yes | Organization unique ID |
+| name | string | Yes | Organization name |
+| government | boolean | No | Whether it's a government |
+| intergovernmentalOrganization | boolean | No | Whether it's an intergovernmental organization |
+| researchOrganization | boolean | No | Whether it's a research organization |
+| sportOrganization | boolean | No | Whether it's a sport organization |
+| medicalOrganization | boolean | No | Whether it's a medical organization |
+| militaryOrganization | boolean | No | Whether it's a military organization |
+| militaryUnit | boolean | No | Whether it's a military unit |
+| governmentAgency | boolean | No | Whether it's a government agency |
+| lawEnforcementAgency | boolean | No | Whether it's a law enforcement agency |
+| prisonOrPenalColony | boolean | No | Whether it's a prison or penal colony |
+| mirror | boolean | No | Whether this organization is from mirror universe |
+| alternateReality | boolean | No | Whether this location is from alternate reality |
+
+
+**spacecraftTypes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11028,7 +11028,7 @@ GET /spacecraft/search
 | spacecrafts | object[] | No | List of spacecrafts matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11041,14 +11041,14 @@ GET /spacecraft/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11057,7 +11057,7 @@ GET /spacecraft/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**spacecrafts 数组项结构:**
+**spacecrafts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11071,7 +11071,7 @@ GET /spacecraft/search
 | operator | object | No | Header organization, embedded in other objects |
 
 
-**spacecraftClass 对象结构:**
+**spacecraftClass Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11079,7 +11079,7 @@ GET /spacecraft/search
 | name | string | Yes | Spacecraft class name |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11087,7 +11087,7 @@ GET /spacecraft/search
 | name | string | Yes | Organization name |
 
 
-**operator 对象结构:**
+**operator Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11143,7 +11143,7 @@ Unknown type
 | spacecrafts | object[] | No | List of spacecrafts matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11156,14 +11156,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11172,7 +11172,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**spacecrafts 数组项结构:**
+**spacecrafts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11186,7 +11186,7 @@ Unknown type
 | operator | object | No | Header organization, embedded in other objects |
 
 
-**spacecraftClass 对象结构:**
+**spacecraftClass Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11194,7 +11194,7 @@ Unknown type
 | name | string | Yes | Spacecraft class name |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11202,7 +11202,7 @@ Unknown type
 | name | string | Yes | Organization name |
 
 
-**operator 对象结构:**
+**operator Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11238,7 +11238,7 @@ GET /spacecraftClass
 | spacecraftClass | object | No | Full spacecraft class, returned when queried using UID |
 
 
-**spacecraftClass 对象结构:**
+**spacecraftClass Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11257,7 +11257,7 @@ GET /spacecraftClass
 | spacecrafts | object[] | No | Spacecrafts |
 
 
-**species 对象结构:**
+**species Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11265,7 +11265,7 @@ GET /spacecraftClass
 | name | string | Yes | Species name |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11285,7 +11285,7 @@ GET /spacecraftClass
 | alternateReality | boolean | No | Whether this location is from alternate reality |
 
 
-**operator 对象结构:**
+**operator Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11305,7 +11305,7 @@ GET /spacecraftClass
 | alternateReality | boolean | No | Whether this location is from alternate reality |
 
 
-**affiliation 对象结构:**
+**affiliation Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11325,7 +11325,7 @@ GET /spacecraftClass
 | alternateReality | boolean | No | Whether this location is from alternate reality |
 
 
-**spacecraftTypes 数组项结构:**
+**spacecraftTypes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11333,7 +11333,7 @@ GET /spacecraftClass
 | name | string | No | Spacecraft type name |
 
 
-**spacecrafts 数组项结构:**
+**spacecrafts Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11347,7 +11347,7 @@ GET /spacecraftClass
 | operator | object | No | Header organization, embedded in other objects |
 
 
-**spacecraftClass 对象结构:**
+**spacecraftClass Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11355,7 +11355,7 @@ GET /spacecraftClass
 | name | string | Yes | Spacecraft class name |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11363,7 +11363,7 @@ GET /spacecraftClass
 | name | string | Yes | Organization name |
 
 
-**operator 对象结构:**
+**operator Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11412,7 +11412,7 @@ GET /spacecraftClass/search
 | spacecraftClasses | object[] | No | List of spacecraft classes matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11425,14 +11425,14 @@ GET /spacecraftClass/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11441,7 +11441,7 @@ GET /spacecraftClass/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**spacecraftClasses 数组项结构:**
+**spacecraftClasses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11458,7 +11458,7 @@ GET /spacecraftClass/search
 | affiliation | object | No | Header organization, embedded in other objects |
 
 
-**species 对象结构:**
+**species Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11466,7 +11466,7 @@ GET /spacecraftClass/search
 | name | string | Yes | Species name |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11474,7 +11474,7 @@ GET /spacecraftClass/search
 | name | string | Yes | Organization name |
 
 
-**operator 对象结构:**
+**operator Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11482,7 +11482,7 @@ GET /spacecraftClass/search
 | name | string | Yes | Organization name |
 
 
-**affiliation 对象结构:**
+**affiliation Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11538,7 +11538,7 @@ Unknown type
 | spacecraftClasses | object[] | No | List of spacecraft classes matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11551,14 +11551,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11567,7 +11567,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**spacecraftClasses 数组项结构:**
+**spacecraftClasses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11584,7 +11584,7 @@ Unknown type
 | affiliation | object | No | Header organization, embedded in other objects |
 
 
-**species 对象结构:**
+**species Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11592,7 +11592,7 @@ Unknown type
 | name | string | Yes | Species name |
 
 
-**owner 对象结构:**
+**owner Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11600,7 +11600,7 @@ Unknown type
 | name | string | Yes | Organization name |
 
 
-**operator 对象结构:**
+**operator Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11608,7 +11608,7 @@ Unknown type
 | name | string | Yes | Organization name |
 
 
-**affiliation 对象结构:**
+**affiliation Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11644,7 +11644,7 @@ GET /species
 | species | object | No | Full species, returned when queried using UID |
 
 
-**species 对象结构:**
+**species Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11667,7 +11667,7 @@ GET /species
 | characters | object[] | No | Characters belonging to the species |
 
 
-**homeworld 对象结构:**
+**homeworld Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11677,7 +11677,7 @@ GET /species
 | location | object | No | Header astronomical object, embedded in other objects |
 
 
-**location 对象结构:**
+**location Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11685,7 +11685,7 @@ GET /species
 | name | string | Yes | Astronomical object name |
 
 
-**quadrant 对象结构:**
+**quadrant Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11695,7 +11695,7 @@ GET /species
 | location | object | No | Header astronomical object, embedded in other objects |
 
 
-**location 对象结构:**
+**location Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11703,7 +11703,7 @@ GET /species
 | name | string | Yes | Astronomical object name |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11774,7 +11774,7 @@ GET /species/search
 | species | object[] | No | List of species matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11787,14 +11787,14 @@ GET /species/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11803,7 +11803,7 @@ GET /species/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**species 数组项结构:**
+**species Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11825,7 +11825,7 @@ GET /species/search
 | alternateReality | boolean | No | Whether this species is from alternate reality |
 
 
-**homeworld 对象结构:**
+**homeworld Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11833,7 +11833,7 @@ GET /species/search
 | name | string | Yes | Astronomical object name |
 
 
-**quadrant 对象结构:**
+**quadrant Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11889,7 +11889,7 @@ Unknown type
 | species | object[] | No | List of species matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11902,14 +11902,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11918,7 +11918,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**species 数组项结构:**
+**species Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11940,7 +11940,7 @@ Unknown type
 | alternateReality | boolean | No | Whether this species is from alternate reality |
 
 
-**homeworld 对象结构:**
+**homeworld Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11948,7 +11948,7 @@ Unknown type
 | name | string | Yes | Astronomical object name |
 
 
-**quadrant 对象结构:**
+**quadrant Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -11984,7 +11984,7 @@ GET /staff
 | staff | object | No | Full staff, returned when queried using UID |
 
 
-**staff 对象结构:**
+**staff Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12064,7 +12064,7 @@ GET /staff
 | movies | object[] | No | Movies on which this person worked |
 
 
-**writtenEpisodes 数组项结构:**
+**writtenEpisodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12087,7 +12087,7 @@ GET /staff
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12095,7 +12095,7 @@ GET /staff
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12103,7 +12103,7 @@ GET /staff
 | title | string | Yes | Season title |
 
 
-**teleplayAuthoredEpisodes 数组项结构:**
+**teleplayAuthoredEpisodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12126,7 +12126,7 @@ GET /staff
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12134,7 +12134,7 @@ GET /staff
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12142,7 +12142,7 @@ GET /staff
 | title | string | Yes | Season title |
 
 
-**storyAuthoredEpisodes 数组项结构:**
+**storyAuthoredEpisodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12165,7 +12165,7 @@ GET /staff
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12173,7 +12173,7 @@ GET /staff
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12181,7 +12181,7 @@ GET /staff
 | title | string | Yes | Season title |
 
 
-**directedEpisodes 数组项结构:**
+**directedEpisodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12204,7 +12204,7 @@ GET /staff
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12212,7 +12212,7 @@ GET /staff
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12220,7 +12220,7 @@ GET /staff
 | title | string | Yes | Season title |
 
 
-**episodes 数组项结构:**
+**episodes Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12243,7 +12243,7 @@ GET /staff
 | finalScriptDate | string | No | Date the episode script was completed |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12251,7 +12251,7 @@ GET /staff
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12259,7 +12259,7 @@ GET /staff
 | title | string | Yes | Season title |
 
 
-**writtenMovies 数组项结构:**
+**writtenMovies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12283,7 +12283,7 @@ GET /staff
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12291,7 +12291,7 @@ GET /staff
 | name | string | Yes | Staff name |
 
 
-**screenplayAuthoredMovies 数组项结构:**
+**screenplayAuthoredMovies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12315,7 +12315,7 @@ GET /staff
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12323,7 +12323,7 @@ GET /staff
 | name | string | Yes | Staff name |
 
 
-**storyAuthoredMovies 数组项结构:**
+**storyAuthoredMovies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12347,7 +12347,7 @@ GET /staff
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12355,7 +12355,7 @@ GET /staff
 | name | string | Yes | Staff name |
 
 
-**directedMovies 数组项结构:**
+**directedMovies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12379,7 +12379,7 @@ GET /staff
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12387,7 +12387,7 @@ GET /staff
 | name | string | Yes | Staff name |
 
 
-**producedMovies 数组项结构:**
+**producedMovies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12411,7 +12411,7 @@ GET /staff
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12419,7 +12419,7 @@ GET /staff
 | name | string | Yes | Staff name |
 
 
-**movies 数组项结构:**
+**movies Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12443,7 +12443,7 @@ GET /staff
 | usReleaseDate | string | No | Date the movie was first released in the United States |
 
 
-**mainDirector 对象结构:**
+**mainDirector Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12492,7 +12492,7 @@ GET /staff/search
 | staff | object[] | No | List of staff matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12505,14 +12505,14 @@ GET /staff/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12521,7 +12521,7 @@ GET /staff/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**staff 数组项结构:**
+**staff Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12638,7 +12638,7 @@ Unknown type
 | staff | object[] | No | List of staff matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12651,14 +12651,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12667,7 +12667,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**staff 数组项结构:**
+**staff Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12764,7 +12764,7 @@ GET /technology
 | technology | object | No | Full technology, returned when queried using UID |
 
 
-**technology 对象结构:**
+**technology Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12833,7 +12833,7 @@ GET /technology/search
 | technology | object[] | No | List of technology matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12846,14 +12846,14 @@ GET /technology/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12862,7 +12862,7 @@ GET /technology/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**technology 数组项结构:**
+**technology Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12938,7 +12938,7 @@ Unknown type
 | technology | object[] | No | List of technology matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12951,14 +12951,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -12967,7 +12967,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**technology 数组项结构:**
+**technology Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13023,7 +13023,7 @@ GET /title
 | title | object | No | Full title, returned when queried using UID |
 
 
-**title 对象结构:**
+**title Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13037,7 +13037,7 @@ GET /title
 | characters | object[] | No | Characters that holds this title |
 
 
-**characters 数组项结构:**
+**characters Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13108,7 +13108,7 @@ GET /title/search
 | titles | object[] | No | List of titles matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13121,14 +13121,14 @@ GET /title/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13137,7 +13137,7 @@ GET /title/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**titles 数组项结构:**
+**titles Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13198,7 +13198,7 @@ Unknown type
 | titles | object[] | No | List of titles matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13211,14 +13211,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13227,7 +13227,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**titles 数组项结构:**
+**titles Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13268,7 +13268,7 @@ GET /tradingCard
 | tradingCard | object | No | Full trading card, returned when queried using UID |
 
 
-**tradingCard 对象结构:**
+**tradingCard Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13281,7 +13281,7 @@ GET /tradingCard
 | productionRun | integer | No | Production run, if different from trading card set production run |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13299,7 +13299,7 @@ GET /tradingCard
 | cardHeight | number | No | Card height, in inches |
 
 
-**tradingCardDeck 对象结构:**
+**tradingCardDeck Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13309,7 +13309,7 @@ GET /tradingCard
 | tradingCardSet | object | No | Header trading card set, embedded in other objects |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13358,7 +13358,7 @@ GET /tradingCard/search
 | tradingCards | object[] | No | List of trading cards matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13371,14 +13371,14 @@ GET /tradingCard/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13387,7 +13387,7 @@ GET /tradingCard/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**tradingCards 数组项结构:**
+**tradingCards Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13400,7 +13400,7 @@ GET /tradingCard/search
 | tradingCardDeck | object | No | Header trading card deck, embedded in other objects |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13408,7 +13408,7 @@ GET /tradingCard/search
 | name | string | Yes | Trading card set name |
 
 
-**tradingCardDeck 对象结构:**
+**tradingCardDeck Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13464,7 +13464,7 @@ Unknown type
 | tradingCards | object[] | No | List of trading cards matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13477,14 +13477,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13493,7 +13493,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**tradingCards 数组项结构:**
+**tradingCards Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13506,7 +13506,7 @@ Unknown type
 | tradingCardDeck | object | No | Header trading card deck, embedded in other objects |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13514,7 +13514,7 @@ Unknown type
 | name | string | Yes | Trading card set name |
 
 
-**tradingCardDeck 对象结构:**
+**tradingCardDeck Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13550,7 +13550,7 @@ GET /tradingCardDeck
 | tradingCardDeck | object | No | Full trading card deck, returned when queried using UID |
 
 
-**tradingCardDeck 对象结构:**
+**tradingCardDeck Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13561,7 +13561,7 @@ GET /tradingCardDeck
 | tradingCards | object[] | No | Trading cards in this deck |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13569,7 +13569,7 @@ GET /tradingCardDeck
 | name | string | Yes | Trading card set name |
 
 
-**tradingCards 数组项结构:**
+**tradingCards Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13582,7 +13582,7 @@ GET /tradingCardDeck
 | tradingCardDeck | object | No | Header trading card deck, embedded in other objects |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13590,7 +13590,7 @@ GET /tradingCardDeck
 | name | string | Yes | Trading card set name |
 
 
-**tradingCardDeck 对象结构:**
+**tradingCardDeck Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13639,7 +13639,7 @@ GET /tradingCardDeck/search
 | tradingCardDecks | object[] | No | List of trading card decks matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13652,14 +13652,14 @@ GET /tradingCardDeck/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13668,7 +13668,7 @@ GET /tradingCardDeck/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**tradingCardDecks 数组项结构:**
+**tradingCardDecks Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13678,7 +13678,7 @@ GET /tradingCardDeck/search
 | tradingCardSet | object | No | Header trading card set, embedded in other objects |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13734,7 +13734,7 @@ Unknown type
 | tradingCardDecks | object[] | No | List of trading card decks matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13747,14 +13747,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13763,7 +13763,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**tradingCardDecks 数组项结构:**
+**tradingCardDecks Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13773,7 +13773,7 @@ Unknown type
 | tradingCardSet | object | No | Header trading card set, embedded in other objects |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13809,7 +13809,7 @@ GET /tradingCardSet
 | tradingCardSet | object | No | Full trading card set, returned when queried using UID |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13831,7 +13831,7 @@ GET /tradingCardSet
 | countriesOfOrigin | object[] | No | Countries of origin |
 
 
-**manufacturers 数组项结构:**
+**manufacturers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13856,7 +13856,7 @@ GET /tradingCardSet
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**tradingCardDecks 数组项结构:**
+**tradingCardDecks Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13866,7 +13866,7 @@ GET /tradingCardSet
 | tradingCardSet | object | No | Header trading card set, embedded in other objects |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13874,7 +13874,7 @@ GET /tradingCardSet
 | name | string | Yes | Trading card set name |
 
 
-**tradingCards 数组项结构:**
+**tradingCards Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13887,7 +13887,7 @@ GET /tradingCardSet
 | tradingCardDeck | object | No | Header trading card deck, embedded in other objects |
 
 
-**tradingCardSet 对象结构:**
+**tradingCardSet Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13895,7 +13895,7 @@ GET /tradingCardSet
 | name | string | Yes | Trading card set name |
 
 
-**tradingCardDeck 对象结构:**
+**tradingCardDeck Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13903,7 +13903,7 @@ GET /tradingCardSet
 | name | string | Yes | Trading card deck name |
 
 
-**countriesOfOrigin 数组项结构:**
+**countriesOfOrigin Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13953,7 +13953,7 @@ GET /tradingCardSet/search
 | tradingCardSets | object[] | No | List of trading card sets matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13966,14 +13966,14 @@ GET /tradingCardSet/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -13982,7 +13982,7 @@ GET /tradingCardSet/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**tradingCardSets 数组项结构:**
+**tradingCardSets Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14048,7 +14048,7 @@ Unknown type
 | tradingCardSets | object[] | No | List of trading card sets matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14061,14 +14061,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14077,7 +14077,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**tradingCardSets 数组项结构:**
+**tradingCardSets Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14123,7 +14123,7 @@ GET /videoGame
 | videoGame | object | No | Full video game, returned when queried using UID |
 
 
-**videoGame 对象结构:**
+**videoGame Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14143,7 +14143,7 @@ GET /videoGame
 | references | object[] | No | References |
 
 
-**publishers 数组项结构:**
+**publishers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14168,7 +14168,7 @@ GET /videoGame
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**developers 数组项结构:**
+**developers Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14193,7 +14193,7 @@ GET /videoGame
 | videoGameCompany | boolean | No | Whether it's a video game company |
 
 
-**platforms 数组项结构:**
+**platforms Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14201,7 +14201,7 @@ GET /videoGame
 | name | string | No | Platform name |
 
 
-**genres 数组项结构:**
+**genres Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14209,7 +14209,7 @@ GET /videoGame
 | name | string | No | Genre name |
 
 
-**ratings 数组项结构:**
+**ratings Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14218,7 +14218,7 @@ GET /videoGame
 | rating | string | No | Rating within specified content rating system |
 
 
-**references 数组项结构:**
+**references Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14268,7 +14268,7 @@ GET /videoGame/search
 | videoGames | object[] | No | List of video games matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14281,14 +14281,14 @@ GET /videoGame/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14297,7 +14297,7 @@ GET /videoGame/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**videoGames 数组项结构:**
+**videoGames Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14359,7 +14359,7 @@ Unknown type
 | videoGames | object[] | No | List of video games matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14372,14 +14372,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14388,7 +14388,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**videoGames 数组项结构:**
+**videoGames Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14430,7 +14430,7 @@ GET /videoRelease
 | videoRelease | object | No | Full video release, returned when queried using UID |
 
 
-**videoRelease 对象结构:**
+**videoRelease Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14469,7 +14469,7 @@ GET /videoRelease
 | languagesDubbed | object[] | No | Languages that are available with dubbing |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14487,7 +14487,7 @@ GET /videoRelease
 | originalBroadcaster | object | No | Header company, embedded in other objects |
 
 
-**productionCompany 对象结构:**
+**productionCompany Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14495,7 +14495,7 @@ GET /videoRelease
 | name | string | Yes | Company title |
 
 
-**originalBroadcaster 对象结构:**
+**originalBroadcaster Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14503,7 +14503,7 @@ GET /videoRelease
 | name | string | Yes | Company title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14514,7 +14514,7 @@ GET /videoRelease
 | numberOfEpisodes | integer | No | Number of episodes in this season |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14522,7 +14522,7 @@ GET /videoRelease
 | title | string | Yes | Series title |
 
 
-**references 数组项结构:**
+**references Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14531,7 +14531,7 @@ GET /videoRelease
 | referenceNumber | string | No | Reference number |
 
 
-**ratings 数组项结构:**
+**ratings Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14540,7 +14540,7 @@ GET /videoRelease
 | rating | string | No | Rating within specified content rating system |
 
 
-**languages 数组项结构:**
+**languages Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14549,7 +14549,7 @@ GET /videoRelease
 | iso6391Code | string | No | ISO 639-1 code |
 
 
-**languagesSubtitles 数组项结构:**
+**languagesSubtitles Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14558,7 +14558,7 @@ GET /videoRelease
 | iso6391Code | string | No | ISO 639-1 code |
 
 
-**languagesDubbed 数组项结构:**
+**languagesDubbed Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14608,7 +14608,7 @@ GET /videoRelease/search
 | videoReleases | object[] | No | List of video releases matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14621,14 +14621,14 @@ GET /videoRelease/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14637,7 +14637,7 @@ GET /videoRelease/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**videoReleases 数组项结构:**
+**videoReleases Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14671,7 +14671,7 @@ GET /videoRelease/search
 | netflixDigitalRelease | boolean | No | Whether this video has been release on Netflix |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14679,7 +14679,7 @@ GET /videoRelease/search
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14735,7 +14735,7 @@ Unknown type
 | videoReleases | object[] | No | List of video releases matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14748,14 +14748,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14764,7 +14764,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**videoReleases 数组项结构:**
+**videoReleases Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14798,7 +14798,7 @@ Unknown type
 | netflixDigitalRelease | boolean | No | Whether this video has been release on Netflix |
 
 
-**series 对象结构:**
+**series Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14806,7 +14806,7 @@ Unknown type
 | title | string | Yes | Series title |
 
 
-**season 对象结构:**
+**season Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14842,7 +14842,7 @@ GET /weapon
 | weapon | object | No | Full weapon, returned when queried using UID |
 
 
-**weapon 对象结构:**
+**weapon Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14898,7 +14898,7 @@ GET /weapon/search
 | weapons | object[] | No | List of weapons matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14911,14 +14911,14 @@ GET /weapon/search
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14927,7 +14927,7 @@ GET /weapon/search
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**weapons 数组项结构:**
+**weapons Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -14990,7 +14990,7 @@ Unknown type
 | weapons | object[] | No | List of weapons matching given criteria |
 
 
-**page 对象结构:**
+**page Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -15003,14 +15003,14 @@ Unknown type
 | lastPage | boolean | No | Whether it is the last page |
 
 
-**sort 对象结构:**
+**sort Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | clauses | object[] | No | List of response sort rules |
 
 
-**clauses 数组项结构:**
+**clauses Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -15019,7 +15019,7 @@ Unknown type
 | clauseOrder | integer | Yes | Order in which this clause was applied |
 
 
-**weapons 数组项结构:**
+**weapons Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

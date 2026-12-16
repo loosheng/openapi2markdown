@@ -52,7 +52,7 @@ POST /app/careInteraction/getInteractionUserList
 | message | string | No | - |
 
 
-**data 对象结构:**
+**data Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -60,7 +60,7 @@ POST /app/careInteraction/getInteractionUserList
 | adminList | object[] | No | 管理员列表 |
 
 
-**normalList 数组项结构:**
+**normalList Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -69,7 +69,7 @@ POST /app/careInteraction/getInteractionUserList
 | userName | string | No | 用户姓名 |
 
 
-**adminList 数组项结构:**
+**adminList Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

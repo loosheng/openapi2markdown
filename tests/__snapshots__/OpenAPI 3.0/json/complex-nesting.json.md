@@ -75,7 +75,7 @@ POST /anything/top-level-object/simple
 | nestedObject_3 | object | No | - |
 
 
-**nestedObject_1 对象结构:**
+**nestedObject_1 Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -84,7 +84,7 @@ POST /anything/top-level-object/simple
 | number | number | No | - |
 
 
-**nestedObject_2 对象结构:**
+**nestedObject_2 Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -93,7 +93,7 @@ POST /anything/top-level-object/simple
 | number | number | No | - |
 
 
-**nestedObject_3 对象结构:**
+**nestedObject_3 Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -115,7 +115,7 @@ POST /anything/top-level-object/simple
 | nestedObject | object | No | - |
 
 
-**nestedObject 对象结构:**
+**nestedObject Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -144,7 +144,7 @@ POST /top-level-object/of-everything
 | string | string | No | - |
 
 
-**objectOfObjectsAndArrays 对象结构:**
+**objectOfObjectsAndArrays Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -154,7 +154,7 @@ POST /top-level-object/of-everything
 | primitive | string | No | - |
 
 
-**singleObject 对象结构:**
+**singleObject Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -163,7 +163,7 @@ POST /top-level-object/of-everything
 | number | number | No | - |
 
 
-**arrayOfObjects 数组项结构:**
+**arrayOfObjects Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -172,7 +172,7 @@ POST /top-level-object/of-everything
 | number | number | No | - |
 
 
-**arrayOfObjectsOfObjectsAndArrays 数组项结构:**
+**arrayOfObjectsOfObjectsAndArrays Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -182,7 +182,7 @@ POST /top-level-object/of-everything
 | primitive | string | No | - |
 
 
-**singleObject 对象结构:**
+**singleObject Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -191,7 +191,7 @@ POST /top-level-object/of-everything
 | number | number | No | - |
 
 
-**arrayOfObjects 数组项结构:**
+**arrayOfObjects Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -216,7 +216,7 @@ POST /top-level-object/of-everything
 | string | string | No | - |
 
 
-**objectOfObjectsAndArrays 对象结构:**
+**objectOfObjectsAndArrays Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -226,7 +226,7 @@ POST /top-level-object/of-everything
 | primitive | string | No | - |
 
 
-**singleObject 对象结构:**
+**singleObject Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -235,7 +235,7 @@ POST /top-level-object/of-everything
 | number | number | No | - |
 
 
-**arrayOfObjects 数组项结构:**
+**arrayOfObjects Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -244,7 +244,7 @@ POST /top-level-object/of-everything
 | number | number | No | - |
 
 
-**arrayOfObjectsOfObjectsAndArrays 数组项结构:**
+**arrayOfObjectsOfObjectsAndArrays Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -254,7 +254,7 @@ POST /top-level-object/of-everything
 | primitive | string | No | - |
 
 
-**singleObject 对象结构:**
+**singleObject Object structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -263,7 +263,7 @@ POST /top-level-object/of-everything
 | number | number | No | - |
 
 
-**arrayOfObjects 数组项结构:**
+**arrayOfObjects Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

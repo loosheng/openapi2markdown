@@ -95,7 +95,7 @@ POST /x-explorer-enabled
 | status | string | No | pet status in the store |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
@@ -134,7 +134,7 @@ PATCH /x-explorer-enabled
 | status | string | No | pet status in the store |
 
 
-**tags 数组项结构:**
+**tags Array item structure:**
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
